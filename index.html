@@ -1,0 +1,2839 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>思修心靈小站｜可愛老爹的 AI LINE 貼圖作品暨創作心得</title>
+  <meta name="description" content="思修心靈小站：我是可愛老爹，我喜歡學習新的事物，我喜歡幫助別人，我希望小小的善念能化成一股助人的力量。展示 AI LINE 全圖形貼圖作品與創作心得。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #FAF7F2;
+      --bg-surface: #FFFFFF;
+      --bg-tea: #EBF3EE;
+      --bg-chat-bubble-in: #FFFFFF;
+      --bg-chat-bubble-out: #D5EEDB;
+      --bg-accent-soft: #F7ECE9;
+      --bg-sticker-mat: #F4EFE6;
+      --text-primary: #2B211B;
+      --text-secondary: #524339;
+      --text-muted: #6B5B50;
+      --brand-primary: #2B6A3D;
+      --brand-primary-hover: #1F512E;
+      --brand-primary-text: #FFFFFF;
+      --brand-warm: #B85461;
+      --brand-gold: #9E6618;
+      --border-color: #DCD2C4;
+      --shadow-soft: 0 8px 24px rgba(43, 33, 27, 0.08);
+      --shadow-card: 0 4px 14px rgba(43, 33, 27, 0.06);
+      --dock-bg: rgba(255, 255, 255, 0.96);
+      --focus-ring: #B85461;
+      --font-sans: 'Noto Sans TC', "PingFang TC", "Microsoft JhengHei", "Heiti TC", "Noto Sans CJK TC", sans-serif;
+      --font-serif: 'Noto Serif TC', "Songti TC", "PMingLiU", "標楷體", serif;
+    }
+
+    html[data-theme="dark"] {
+      --bg-page: #161412;
+      --bg-surface: #221E1B;
+      --bg-tea: #17241E;
+      --bg-chat-bubble-in: #282320;
+      --bg-chat-bubble-out: #23422E;
+      --bg-accent-soft: #2D2123;
+      --bg-sticker-mat: #2C2723;
+      --text-primary: #F6F0E8;
+      --text-secondary: #D7CCC0;
+      --text-muted: #B8ABA0;
+      --brand-primary: #57B472;
+      --brand-primary-hover: #6CC686;
+      --brand-primary-text: #0F1D14;
+      --brand-warm: #E88B97;
+      --brand-gold: #E5B058;
+      --border-color: #3D3630;
+      --shadow-soft: 0 10px 28px rgba(0, 0, 0, 0.42);
+      --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.3);
+      --dock-bg: rgba(34, 30, 27, 0.96);
+      --focus-ring: #E5B058;
+    }
+
+    html {
+      font-size: 21px;
+      scroll-behavior: smooth;
+      box-sizing: border-box;
+    }
+
+    html.font-large {
+      font-size: 24px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: inherit;
+    }
+
+    body {
+      margin: 0;
+      padding: 0 0 104px 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.8;
+      letter-spacing: 0.02em;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 12px;
+      z-index: 9999;
+      background: var(--brand-primary);
+      color: var(--brand-primary-text);
+      padding: 14px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .skip-link:focus {
+      left: 16px;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 56px;
+      padding: 12px 22px;
+      border-radius: 16px;
+      border: 2px solid transparent;
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      font-weight: 700;
+      line-height: 1.35;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background-color: var(--brand-primary);
+      color: var(--brand-primary-text);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--brand-primary-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      border-color: var(--border-color);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--brand-primary);
+      background-color: var(--bg-tea);
+    }
+
+    .btn-warm {
+      background-color: var(--brand-warm);
+      color: #FFFFFF;
+    }
+
+    .btn-warm:hover {
+      filter: brightness(0.92);
+    }
+
+    /* 圖片未解壓縮自動偵測提示橫幅 */
+    .assets-alert {
+      display: none;
+      background-color: #FFF4E5;
+      color: #4A2C00;
+      border-bottom: 3px solid #D97706;
+      padding: 18px 0;
+    }
+    .assets-alert.visible {
+      display: block;
+    }
+    .assets-alert-box {
+      background: #FFFFFF;
+      border: 2px solid #D97706;
+      border-radius: 20px;
+      padding: 20px;
+    }
+    .assets-alert-title {
+      margin: 0 0 8px 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #B45309;
+    }
+    .assets-alert-steps {
+      margin: 0 0 14px 0;
+      padding-left: 1.3em;
+      font-size: 0.95rem;
+    }
+    .folder-picker-label {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 56px;
+      padding: 12px 22px;
+      border-radius: 16px;
+      background: #2B6A3D;
+      color: #FFFFFF;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* 頂部功能列 */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background-color: var(--dock-bg);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-color);
+      padding: 10px 0;
+    }
+
+    .top-bar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .site-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-primary);
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.15rem;
+      min-height: 56px;
+    }
+
+    /* 可愛老爹 CSS 裁切圓形頭像（不修改原圖） */
+    .daddy-avatar-crop {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background-color: #00B900;
+      background-repeat: no-repeat;
+      background-size: 460% 230%;
+      background-position: 31% 4%;
+      border: 2px solid var(--brand-primary);
+      flex-shrink: 0;
+      display: inline-block;
+    }
+
+    .top-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .top-controls .btn {
+      padding: 10px 14px;
+      font-size: 0.85rem;
+    }
+
+    /* 章節通用標題 */
+    .section-block {
+      padding: 44px 0;
+      scroll-margin-top: 82px;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background-color: var(--bg-accent-soft);
+      color: var(--brand-warm);
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      border: 1px solid var(--border-color);
+    }
+
+    .section-title {
+      margin: 0 0 12px 0;
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      line-height: 1.4;
+      color: var(--text-primary);
+    }
+
+    .section-desc {
+      margin: 0 auto;
+      max-width: 720px;
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    /* 首頁迎賓區 */
+    .hero-section {
+      padding: 28px 0 36px;
+      scroll-margin-top: 82px;
+    }
+
+    .hero-card {
+      background: var(--bg-surface);
+      border: 2px solid var(--border-color);
+      border-radius: 28px;
+      padding: 28px 22px;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (min-width: 820px) {
+      .hero-card {
+        padding: 40px 38px;
+      }
+      .hero-grid {
+        grid-template-columns: 1.12fr 0.88fr;
+        gap: 32px;
+      }
+    }
+
+    .hero-subtitle {
+      margin: 0 0 8px 0;
+      color: var(--brand-warm);
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .hero-title {
+      margin: 0 0 18px 0;
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      line-height: 1.3;
+      color: var(--text-primary);
+    }
+
+    .harvest-banner {
+      background: linear-gradient(135deg, var(--bg-tea), var(--bg-accent-soft));
+      border: 2px solid var(--brand-gold);
+      border-radius: 20px;
+      padding: 18px 20px;
+      margin-bottom: 20px;
+    }
+
+    .harvest-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--brand-gold);
+      margin-bottom: 4px;
+    }
+
+    .harvest-quote {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.45;
+    }
+
+    .intro-box {
+      background: var(--bg-page);
+      border-left: 5px solid var(--brand-primary);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      color: var(--text-primary);
+      font-size: 1rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-actions .btn {
+      flex: 1 1 210px;
+      min-height: 60px;
+    }
+
+    /* 首頁右側：可愛老爹全圖形貼圖展示卡 */
+    .hero-visual {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      background: var(--bg-tea);
+      border: 2px solid var(--border-color);
+      border-radius: 24px;
+      padding: 18px 16px;
+    }
+
+    .hero-visual-badge {
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: var(--brand-primary);
+      color: var(--brand-primary-text);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .hero-full-graphic-stage {
+      width: 100%;
+      max-width: 310px;
+      height: 180px;
+      border-radius: 20px;
+      border: 3px solid var(--brand-primary);
+      background-color: #00B900;
+      background-repeat: no-repeat;
+      background-size: 400% 300%;
+      background-position: 66.6667% 33.3333%;
+      box-shadow: var(--shadow-card);
+    }
+
+    .hero-full-sheet-box {
+      width: 100%;
+      max-width: 310px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid var(--border-color);
+      background: #00B900;
+    }
+
+    .hero-full-sheet-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .hero-visual-caption {
+      margin: 0;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      text-align: center;
+    }
+
+    /* CSS 裁切單張全圖形貼圖元件（4欄×2列） */
+    .daddy-crop-card {
+      background-color: #00B900;
+      background-repeat: no-repeat;
+      background-size: 400% 200%;
+      border-radius: 14px;
+      display: block;
+    }
+
+    /* LINE 祝福聊天室 */
+    .chat-wrapper {
+      background: var(--bg-tea);
+      border: 2px solid var(--border-color);
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .chat-topbar {
+      background: var(--brand-primary);
+      color: var(--brand-primary-text);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .chat-room-name {
+      font-weight: 700;
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .chat-status-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #A7F3D0;
+      display: inline-block;
+    }
+
+    .chat-log {
+      padding: 20px 16px;
+      max-height: 480px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .msg-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      max-width: 90%;
+    }
+
+    .msg-row.incoming {
+      align-self: flex-start;
+    }
+
+    .msg-row.outgoing {
+      align-self: flex-end;
+      flex-direction: row-reverse;
+    }
+
+    .msg-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--bg-surface);
+      border: 2px solid var(--brand-primary);
+      overflow: hidden;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .msg-avatar.daddy-face {
+      background-color: #00B900;
+      background-repeat: no-repeat;
+      background-size: 460% 230%;
+      background-position: 31% 4%;
+    }
+
+    .msg-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .msg-content-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .msg-sender {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      padding: 0 4px;
+    }
+
+    .msg-row.outgoing .msg-sender {
+      text-align: right;
+    }
+
+    .msg-bubble {
+      background: var(--bg-chat-bubble-in);
+      color: var(--text-primary);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 14px 18px;
+      font-size: 0.98rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .msg-row.outgoing .msg-bubble {
+      background: var(--bg-chat-bubble-out);
+      border-color: var(--brand-primary);
+    }
+
+    .msg-sticker-box {
+      width: 175px;
+      height: 155px;
+      border-radius: 16px;
+      background: var(--bg-sticker-mat);
+      padding: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 8px;
+    }
+
+    .msg-sticker-box.bg-dark {
+      background: #121212;
+    }
+
+    .msg-sticker-box.bg-green {
+      background: #00B900;
+      width: 230px;
+      height: 145px;
+    }
+
+    .msg-sticker-box.full-graphic-msg {
+      background: #00B900;
+      width: 210px;
+      height: 180px;
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .msg-sticker-box img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .chat-tray {
+      background: var(--bg-surface);
+      border-top: 2px solid var(--border-color);
+      padding: 18px 16px;
+    }
+
+    .tray-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .tray-label {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text-primary);
+    }
+
+    .tray-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tray-tab {
+      min-height: 56px;
+      padding: 10px 16px;
+      border-radius: 14px;
+      border: 2px solid var(--border-color);
+      background: var(--bg-page);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .tray-tab[aria-selected="true"] {
+      background: var(--brand-primary);
+      color: var(--brand-primary-text);
+      border-color: var(--brand-primary);
+    }
+
+    .sticker-picker-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 12px;
+      max-height: 360px;
+      overflow-y: auto;
+      padding: 4px;
+    }
+
+    .sticker-pick-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      min-height: 152px;
+      padding: 12px 10px;
+      border-radius: 18px;
+      border: 2px solid var(--border-color);
+      background: var(--bg-page);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      cursor: pointer;
+      text-align: center;
+      transition: transform 0.15s ease, border-color 0.2s ease;
+    }
+
+    .sticker-pick-btn:hover {
+      border-color: var(--brand-primary);
+      transform: translateY(-2px);
+    }
+
+    .sticker-pick-thumb {
+      width: 104px;
+      height: 90px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px;
+      background: var(--bg-sticker-mat);
+      overflow: hidden;
+    }
+
+    .sticker-pick-thumb.bg-dark {
+      background: #121212;
+    }
+
+    .sticker-pick-thumb.bg-green {
+      background: #00B900;
+    }
+
+    .sticker-pick-thumb.crop-thumb {
+      background: #00B900;
+      padding: 0;
+    }
+
+    .sticker-pick-thumb img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .sticker-pick-name {
+      font-size: 0.82rem;
+      font-weight: 700;
+      line-height: 1.3;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .chat-footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+      justify-content: flex-end;
+    }
+
+    /* 會動的貼圖分鏡劇場 */
+    .theater-card {
+      background: var(--bg-surface);
+      border: 2px solid var(--border-color);
+      border-radius: 26px;
+      padding: 24px 20px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .theater-selector {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    .theater-stage-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .sprite-stage {
+      width: 280px;
+      height: 220px;
+      border-radius: 24px;
+      border: 4px solid var(--brand-primary);
+      background-color: #00B900;
+      background-repeat: no-repeat;
+      background-size: 400% 300%;
+      background-position: 0% 0%;
+      box-shadow: var(--shadow-card);
+    }
+
+    .sprite-stage.wide {
+      width: 320px;
+      height: 190px;
+    }
+
+    .theater-info {
+      text-align: center;
+    }
+
+    .theater-caption {
+      font-weight: 700;
+      font-size: 1.05rem;
+      margin: 0 0 6px 0;
+    }
+
+    .theater-frame-badge {
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: var(--bg-tea);
+      color: var(--brand-primary);
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    .theater-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .sheet-preview-box {
+      margin-top: 20px;
+      width: 100%;
+      max-width: 680px;
+      background: var(--bg-page);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 14px;
+      text-align: center;
+    }
+
+    .sheet-preview-box img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      display: block;
+    }
+
+    .sheet-preview-note {
+      margin: 8px 0 0 0;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    /* 無字原圖與祝福完稿對照 */
+    .compare-card {
+      background: var(--bg-surface);
+      border: 2px solid var(--border-color);
+      border-radius: 26px;
+      padding: 24px 20px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .compare-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 680px) {
+      .compare-grid {
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+      }
+    }
+
+    .compare-item {
+      background: var(--bg-page);
+      border: 2px solid var(--border-color);
+      border-radius: 20px;
+      padding: 18px;
+      text-align: center;
+    }
+
+    .compare-item.finished {
+      border-color: var(--brand-primary);
+      background: var(--bg-tea);
+    }
+
+    .compare-step-badge {
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+    }
+
+    .compare-img-wrap {
+      width: 190px;
+      height: 170px;
+      margin: 0 auto 12px;
+      background: var(--bg-sticker-mat);
+      border-radius: 16px;
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .compare-img-wrap img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .compare-arrow {
+      text-align: center;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--brand-primary);
+    }
+
+    /* 創作心得 */
+    .story-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .story-card {
+      background: var(--bg-surface);
+      border: 2px solid var(--border-color);
+      border-radius: 24px;
+      padding: 24px 22px;
+      box-shadow: var(--shadow-card);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+
+    @media (min-width: 720px) {
+      .story-card {
+        grid-template-columns: 185px 1fr;
+        padding: 28px 30px;
+        gap: 26px;
+      }
+    }
+
+    .story-illus {
+      width: 175px;
+      height: 150px;
+      margin: 0 auto;
+      border-radius: 22px;
+      background: var(--bg-sticker-mat);
+      border: 2px solid var(--border-color);
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .story-illus.bg-dark {
+      background: #121212;
+    }
+
+    .story-illus.bg-green {
+      background: #00B900;
+      padding: 6px;
+    }
+
+    .story-illus img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .story-eyebrow {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--brand-primary);
+      margin-bottom: 6px;
+    }
+
+    .story-heading {
+      margin: 0 0 12px 0;
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      line-height: 1.45;
+      color: var(--text-primary);
+    }
+
+    .story-body {
+      margin: 0;
+      color: var(--text-primary);
+      font-size: 1rem;
+      line-height: 1.85;
+    }
+
+    .overall-summary-box {
+      margin-top: 28px;
+      background: var(--bg-tea);
+      border: 2px solid var(--brand-primary);
+      border-radius: 24px;
+      padding: 26px 24px;
+    }
+
+    .overall-summary-box h3 {
+      margin: 0 0 12px 0;
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      color: var(--brand-primary);
+    }
+
+    .raw-qa-details {
+      margin-top: 20px;
+      background: var(--bg-surface);
+      border: 2px solid var(--border-color);
+      border-radius: 18px;
+      padding: 6px 18px;
+    }
+
+    .raw-qa-details summary {
+      min-height: 56px;
+      display: flex;
+      align-items: center;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--text-primary);
+      list-style: none;
+    }
+
+    .raw-qa-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .raw-qa-content {
+      padding: 12px 0 18px;
+      border-top: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .raw-qa-content h4 {
+      margin: 16px 0 6px;
+      color: var(--text-primary);
+      font-size: 1rem;
+    }
+
+    .raw-qa-content p {
+      margin: 6px 0;
+    }
+
+    /* 全部貼圖作品展覽館 */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .art-card {
+      background: var(--bg-surface);
+      border: 2px solid var(--border-color);
+      border-radius: 22px;
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: transform 0.18s ease, border-color 0.2s ease;
+    }
+
+    .art-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--brand-primary);
+    }
+
+    .art-frame {
+      width: 100%;
+      height: 190px;
+      border-radius: 16px;
+      background: var(--bg-sticker-mat);
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .art-frame.bg-dark {
+      background: #121212;
+    }
+
+    .art-frame.bg-green {
+      background: #00B900;
+    }
+
+    .art-frame img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .art-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .art-cat-pill {
+      align-self: flex-start;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: var(--bg-tea);
+      color: var(--brand-primary);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .art-caption {
+      margin: 0;
+      font-weight: 700;
+      font-size: 0.92rem;
+      line-height: 1.45;
+      color: var(--text-primary);
+    }
+
+    .art-file-tag {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      word-break: break-all;
+    }
+
+    .art-card-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .art-card-actions .btn {
+      flex: 1;
+      padding: 10px 12px;
+      font-size: 0.85rem;
+    }
+
+    /* 作品放大燈箱 */
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(20, 16, 14, 0.82);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .lightbox-backdrop.open {
+      display: flex;
+    }
+
+    .lightbox-dialog {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 2px solid var(--border-color);
+      border-radius: 26px;
+      width: 100%;
+      max-width: 680px;
+      max-height: 92vh;
+      overflow-y: auto;
+      padding: 24px 20px;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.5);
+    }
+
+    .lightbox-img-box {
+      width: 100%;
+      min-height: 240px;
+      max-height: 380px;
+      border-radius: 18px;
+      background: var(--bg-sticker-mat);
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    .lightbox-img-box.bg-dark {
+      background: #121212;
+    }
+
+    .lightbox-img-box.bg-green {
+      background: #00B900;
+    }
+
+    .lightbox-img-box img {
+      max-width: 100%;
+      max-height: 350px;
+      object-fit: contain;
+    }
+
+    .lightbox-title {
+      margin: 0 0 8px 0;
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+    }
+
+    .lightbox-blessing {
+      margin: 0 0 10px 0;
+      color: var(--brand-primary);
+      font-weight: 700;
+    }
+
+    .lightbox-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .lightbox-actions .btn {
+      flex: 1 1 140px;
+    }
+
+    /* 頁尾 */
+    .site-footer {
+      text-align: center;
+      padding: 36px 18px 24px;
+      border-top: 2px solid var(--border-color);
+      background: var(--bg-surface);
+      margin-top: 24px;
+    }
+
+    .footer-quote {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--brand-primary);
+      margin: 0 0 10px 0;
+    }
+
+    .footer-note {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+    }
+
+    /* 全站固定可見底部大型膠囊導覽列 */
+    .bottom-dock {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: var(--dock-bg);
+      backdrop-filter: blur(12px);
+      border-top: 2px solid var(--border-color);
+      padding: 8px 10px;
+      box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .bottom-dock-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .dock-link {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 60px;
+      padding: 6px 4px;
+      border-radius: 16px;
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      border: 2px solid transparent;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    @media (min-width: 600px) {
+      .dock-link {
+        flex-direction: row;
+        gap: 8px;
+        font-size: 0.95rem;
+      }
+    }
+
+    .dock-link:hover {
+      background: var(--bg-tea);
+      color: var(--text-primary);
+    }
+
+    .dock-link[aria-current="page"] {
+      background: var(--brand-primary);
+      color: var(--brand-primary-text);
+    }
+
+    .dock-icon {
+      font-size: 1.15rem;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳至主要內容</a>
+
+  <!-- 若使用者未解壓縮就直接從 ZIP 內點開 index.html，自動顯示貼心引導與資料夾載入按鈕 -->
+  <div id="assets-alert" class="assets-alert" role="alert">
+    <div class="container">
+      <div class="assets-alert-box">
+        <p class="assets-alert-title">貼心提醒：目前找不到「assets」圖片資料夾喔！</p>
+        <ol class="assets-alert-steps">
+          <li>如果您剛下載壓縮檔，請先對 <strong>.zip 檔案按右鍵 → 選擇「全部解壓縮」</strong>，不要直接在壓縮檔視窗裡點開 <code>index.html</code>。</li>
+          <li>請確認解壓縮後的 <strong><code>index.html</code></strong> 與 <strong><code>assets</code> 資料夾</strong>放在同一個資料夾內。</li>
+          <li>或者，您也可以直接點下方綠色按鈕，選取電腦裡的 <strong><code>assets</code> 資料夾</strong>，畫面就會立刻顯示全部 43 張貼圖：</li>
+        </ol>
+        <label class="folder-picker-label">
+          <span>📂 點此選取電腦裡的 assets 圖片資料夾</span>
+          <input type="file" id="manual-assets-picker" webkitdirectory directory multiple style="display:none;">
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- 頂部精簡功能列 -->
+  <header class="top-bar">
+    <div class="container top-bar-inner">
+      <a href="#hero" class="site-brand">
+        <span class="daddy-avatar-crop js-daddy-bg" role="img" aria-label="可愛老爹頭像"></span>
+        <span>思修心靈小站</span>
+      </a>
+      <div class="top-controls">
+        <button type="button" id="btn-font-toggle" class="btn btn-secondary" aria-pressed="false">
+          <span aria-hidden="true">A+</span>
+          <span id="font-toggle-label">放大字體</span>
+        </button>
+        <button type="button" id="btn-theme-toggle" class="btn btn-secondary" aria-pressed="false">
+          <span id="theme-toggle-icon" aria-hidden="true">🌙</span>
+          <span id="theme-toggle-label">深色模式</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 章節一：迎賓首頁（可愛老爹 + 全圖形貼圖展示） -->
+    <section id="hero" class="hero-section" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-grid">
+            <div>
+              <p class="hero-subtitle">一念善心，畫出專屬的溫暖祝福</p>
+              <h1 id="hero-heading" class="hero-title">思修心靈小站</h1>
+
+              <div class="harvest-banner" role="region" aria-label="最大收穫引言">
+                <span class="harvest-label">這次 AI LINE 貼圖創作最大的收穫</span>
+                <p class="harvest-quote">「能夠製作自已專屬的貼圖」</p>
+              </div>
+
+              <div class="intro-box">
+                <p style="margin:0;">我是可愛老爹，我喜歡學習新的事物，我喜歡幫助別人，我希望小小的善念能化成一股助人的力量。</p>
+              </div>
+
+              <div class="hero-actions">
+                <a href="#chatroom" class="btn btn-primary">試傳祝福貼圖</a>
+                <a href="#reflection" class="btn btn-secondary">閱讀創作心得</a>
+              </div>
+            </div>
+
+            <div class="hero-visual">
+              <span class="hero-visual-badge">可愛老爹・全圖形貼圖展示</span>
+              <div id="hero-full-graphic-stage" class="hero-full-graphic-stage" role="img" aria-label="可愛老爹繽紛彩帶拉砲慶祝全圖形貼圖動畫"></div>
+              <div class="hero-full-sheet-box">
+                <img data-asset="繽紛祝福男性表情貼圖集.png" src="assets/繽紛祝福男性表情貼圖集.png" alt="可愛老爹日常祝福全圖形貼圖集（恭喜、好的、了解、推爆、早日康復、保重、開心、福氣滿滿）" onerror="document.getElementById('assets-alert').classList.add('visible')">
+              </div>
+              <p class="hero-visual-caption">可愛老爹親自上陣：全圖形動態與日常祝福貼圖</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 章節二：可愛老爹的 LINE 祝福聊天室 -->
+    <section id="chatroom" class="section-block" aria-labelledby="chatroom-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">互動體驗</span>
+          <h2 id="chatroom-heading" class="section-title">可愛老爹的 LINE 祝福聊天室</h2>
+          <p class="section-desc">點選下方任一張全圖形貼圖或小沙彌貼圖，就能在聊天視窗裡模擬傳送祝福，看看可愛老爹與小沙彌如何把喜悅送到親友身邊。</p>
+        </div>
+
+        <div class="chat-wrapper">
+          <div class="chat-topbar">
+            <div class="chat-room-name">
+              <span class="chat-status-dot" aria-hidden="true"></span>
+              <span>思修心靈小站・可愛老爹祝福群組</span>
+            </div>
+            <span style="font-size:0.85rem; opacity:0.92;">點擊貼圖即可傳送</span>
+          </div>
+
+          <div id="chat-log" class="chat-log" role="log" aria-live="polite" aria-label="模擬 LINE 聊天訊息紀錄"></div>
+
+          <div class="chat-tray">
+            <div class="tray-header">
+              <span class="tray-label">請選擇一張要送出的祝福貼圖：</span>
+              <div class="tray-tabs" role="tablist" aria-label="聊天室貼圖分類">
+                <button type="button" class="tray-tab" role="tab" aria-selected="true" data-tray="daddy_single">可愛老爹全圖形</button>
+                <button type="button" class="tray-tab" role="tab" aria-selected="false" data-tray="featured">精選祝福</button>
+                <button type="button" class="tray-tab" role="tab" aria-selected="false" data-tray="blessing">小沙彌問候</button>
+                <button type="button" class="tray-tab" role="tab" aria-selected="false" data-tray="cute_monk">萌趣小沙彌</button>
+              </div>
+            </div>
+
+            <div id="sticker-picker-grid" class="sticker-picker-grid"></div>
+
+            <div class="chat-footer-actions">
+              <button type="button" id="btn-random-sticker" class="btn btn-primary">隨機送出祝福</button>
+              <button type="button" id="btn-clear-chat" class="btn btn-secondary">清除對話</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 章節三：會動的貼圖分鏡劇場 -->
+    <section id="theater" class="section-block" aria-labelledby="theater-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">全圖形動態演示</span>
+          <h2 id="theater-heading" class="section-title">會動的貼圖分鏡劇場</h2>
+          <p class="section-desc">從靜態貼圖、動態貼圖到全圖形貼圖，點選下方可愛老爹分鏡連拍作品，就能觀看動起來的活潑模樣。</p>
+        </div>
+
+        <div class="theater-card">
+          <div class="theater-selector" role="group" aria-label="選擇動態分鏡作品">
+            <button type="button" class="btn btn-primary sprite-select-btn" data-sprite="0" aria-pressed="true">01恭喜（繽紛彩帶全圖形版）</button>
+            <button type="button" class="btn btn-secondary sprite-select-btn" data-sprite="1" aria-pressed="false">01恭喜（拉響砲慶祝）</button>
+            <button type="button" class="btn btn-secondary sprite-select-btn" data-sprite="2" aria-pressed="false">02好的（微笑比讚）</button>
+          </div>
+
+          <div class="theater-stage-wrap">
+            <div id="sprite-stage" class="sprite-stage wide" role="img" aria-label="可愛老爹繽紛彩帶拉砲慶祝全圖形貼圖動態演示"></div>
+
+            <div class="theater-info">
+              <p id="theater-caption" class="theater-caption">可愛老爹繽紛彩帶拉砲慶祝全圖形貼圖（寬幅 12 格連拍）</p>
+              <span id="theater-frame-badge" class="theater-frame-badge">第 1 / 12 格</span>
+            </div>
+
+            <div class="theater-controls">
+              <button type="button" id="btn-sprite-toggle" class="btn btn-primary">暫停動畫</button>
+              <button type="button" id="btn-sprite-speed" class="btn btn-secondary">慢速細看</button>
+            </div>
+
+            <div class="sheet-preview-box">
+              <img id="sprite-full-sheet" data-asset="01恭喜 .png" src="assets/01恭喜 .png" alt="可愛老爹繽紛彩帶拉砲慶祝全圖形貼圖（寬幅 12 格連拍）完整分鏡圖">
+              <p class="sheet-preview-note">上方動畫由這張 12 格連續分鏡原圖逐格循環播放而成（原圖完整保留未修改）。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 章節四：無字原圖與祝福完稿對照 -->
+    <section id="comparison" class="section-block" aria-labelledby="comparison-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">創作巧思</span>
+          <h2 id="comparison-heading" class="section-title">無字原圖與祝福完稿對照</h2>
+          <p class="section-desc">從構思畫面到加上日常問候語，左右對照看看貼圖如何一步步變得更生動實用。</p>
+        </div>
+
+        <div class="compare-card">
+          <div id="compare-pills" class="compare-pills" role="group" aria-label="選擇對照組別"></div>
+
+          <div class="compare-grid">
+            <div class="compare-item">
+              <span class="compare-step-badge">步驟一｜無字原圖</span>
+              <div class="compare-img-wrap">
+                <img id="compare-raw-img" data-asset="5-1 (4).png" src="assets/5-1 (4).png" alt="小沙彌捧著葉片茶杯沐浴陽光（無字原畫）">
+              </div>
+              <p id="compare-raw-caption" style="margin:0; font-weight:700; font-size:0.92rem;">小沙彌捧著葉片茶杯沐浴陽光（無字原畫）</p>
+            </div>
+
+            <div class="compare-arrow" aria-hidden="true">➡</div>
+
+            <div class="compare-item finished">
+              <span class="compare-step-badge">步驟二｜祝福完稿</span>
+              <div class="compare-img-wrap">
+                <img id="compare-done-img" data-asset="5-1 (3).png" src="assets/5-1 (3).png" alt="小沙彌捧熱茶配暖陽貼圖「早安，您好！」">
+              </div>
+              <p id="compare-done-caption" style="margin:0 0 12px 0; font-weight:700; font-size:0.92rem;">小沙彌捧熱茶配暖陽貼圖「早安，您好！」</p>
+              <button type="button" id="btn-compare-try" class="btn btn-primary">在聊天室試傳這張</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 章節五：AI LINE 貼圖創作心得 -->
+    <section id="reflection" class="section-block" aria-labelledby="reflection-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">創作心路</span>
+          <h2 id="reflection-heading" class="section-title">一念善心，畫出專屬的溫暖祝福</h2>
+          <p class="section-desc">記錄從最初接觸新科技、反覆與 AI 溝通練習，到與家人和法親分享喜悅的點滴歷程。</p>
+        </div>
+
+        <div class="story-list">
+          <article class="story-card">
+            <div class="story-illus bg-dark">
+              <img data-asset="08.jpg" src="assets/08.jpg" alt="身著橘紅袈裟、手持念珠微笑致意的彩繪風小沙彌">
+            </div>
+            <div>
+              <span class="story-eyebrow">01｜WHY — 創作初心</span>
+              <h3 class="story-heading">一念學習心，化作小沙彌的親切祝福</h3>
+              <p class="story-body">我是抱著學習的心態接觸新科技，希望藉此提升自己的工作與生活能力，也想創作出有特色、能展現個人風格的貼圖。除了使用個人照片外，因為自己是學佛人，特別喜歡以小沙彌等佛教人物來問候朋友與法親家人，感覺格外親切。貼圖裡的用語、表情與動作都貼近日常生活，希望能把內心的喜悅與滿滿祝福傳遞給大家。</p>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <div class="story-illus bg-green">
+              <img data-asset="繽紛祝福男性表情貼圖集.png" src="assets/繽紛祝福男性表情貼圖集.png" alt="可愛老爹日常祝福全圖形貼圖集（恭喜、好的、了解、推爆、早日康復、保重、開心、福氣滿滿）">
+            </div>
+            <div>
+              <span class="story-eyebrow">02｜HOW — 創作歷程（全圖形貼圖）</span>
+              <h3 class="story-heading">從卡關到熟能生巧，也能教人做貼圖</h3>
+              <p class="story-body">從最初的一個想法，經歷發想、構思與實作，一步步完成了靜態、動態到全圖形貼圖。其中我對全圖形貼圖印象最深，因為它更能展現活潑有趣、吸引人注目的效果，作品也生動有特色。剛開始操作時難免不熟悉、遇到卡關，但我依照老師的提示詞搭配 AI 反覆練習，漸漸熟能生巧、駕輕就熟。現在不僅能做出貼近自己喜好的實用貼圖，還能教導別人一起製作。</p>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <div class="story-illus">
+              <img data-asset="3-3 (8).png" src="assets/3-3 (8).png" alt="小沙彌手持木杖登頂微笑貼圖「關關難過關關過」">
+            </div>
+            <div>
+              <span class="story-eyebrow">03｜GROWTH — 學習與成長</span>
+              <h3 class="story-heading">靜心與 AI 對話，克服困難達成理想</h3>
+              <p class="story-body">從不熟悉到獨立完成作品，我最大的收穫是學會耐心，懂得靜下心來慢慢思考。在與 AI 反覆互動修改的過程中，我體會到必須不斷與它溝通，並學會用具體的指令，AI 才能生成我真正想要的畫面。當終於克服困難、達成自己的目標理想時，心中充滿成就感。這次學到的 AI 技能非常實用，未來也能繼續應用在工作與日常生活中。</p>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <div class="story-illus">
+              <img data-asset="03.png" src="assets/03.png" alt="小沙彌閉眼合十感恩貼圖「謝謝」">
+            </div>
+            <div>
+              <span class="story-eyebrow">04｜STORY — 分享與感動</span>
+              <h3 class="story-heading">親友一句「很像您」，讓互動更親近</h3>
+              <p class="story-body">當貼圖走進生活，我把這份學習成果與喜悅分享給親友，大家看到時都覺得又驚訝又歡喜，紛紛給予鼓勵與讚嘆。使用貼圖聊天時，朋友還笑著說：「這個貼圖很像您本人耶！」自己親手做的貼圖，不僅拉近了我和家人之間的距離，也讓日常互動變得更有趣、更親近。這次經驗讓我深刻感受到，科技真的能豐富人的生活，讓我們的人生更加精彩。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="overall-summary-box">
+          <h3>整體創作心得</h3>
+          <p class="story-body" style="margin-bottom:14px;">這次 AI LINE 貼圖創作，帶給我最大的收穫就是能夠親手製作屬於自己的專屬貼圖。從一開始的生疏卡關，到靜下心與 AI 反覆溝通、熟能生巧，我不僅克服困難達成了目標，更把小沙彌與可愛老爹的喜悅與祝福分享給家人與法親，讓彼此互動更親近，也體會到科技讓生活更精彩。</p>
+          <p class="harvest-quote" style="font-size:1.15rem; color:var(--brand-gold);">核心收穫：「能夠製作自已專屬的貼圖」</p>
+        </div>
+
+        <details class="raw-qa-details">
+          <summary>查看原始問答紀錄（保留填寫原文）</summary>
+          <div class="raw-qa-content">
+            <p><strong>主題：</strong>思修心靈小站</p>
+            <p><strong>思考訂定主題：這次 AI LINE 貼圖創作，帶給自己最大的收穫是什麼？</strong><br>能夠製作自已專屬的貼圖</p>
+
+            <h4>01｜WHY — 創作初心</h4>
+            <p>我是抱著學習心態來學習新的科技及知識，藉此增加自己的工作及生活能力。</p>
+            <p><strong>為什麼想設計這組貼圖？</strong> 因為我希望製作屬於有特色又能顯現個人特色的貼圖。</p>
+            <p><strong>角色選擇：</strong> 除了用我個人照片外，因為我是學佛人，喜歡用佛教人物如小沙彌等圖片來問候我的朋友及法親家人比較有親切感。</p>
+            <p><strong>主題發想：</strong> 因為這些都是日常會用到的會語、表情及動作皆與生活日常有息息相關。</p>
+            <p><strong>創作期待：</strong> 內心的喜悅及祝福</p>
+
+            <h4>02｜HOW — 創作歷程</h4>
+            <p>剛開始有點不熟悉，但多練習幾次就熟能生巧自然而然就駕輕就熟了，現在已經學會自己製作而且可以教導別人製作。從一個想法到一組會動的貼圖。</p>
+            <p><strong>創作過程：</strong> 從發想、構思、及實作希望製作更貼近自己的喜好的實用貼圖。</p>
+            <p><strong>印象深刻：</strong> 全圖形貼圖，因為更能展現活潑有趣吸引人注目的貼圓</p>
+            <p><strong>挑戰突破：</strong> 剛開始會遇到卡關不順利，但多練幾次之後熟能生巧就會了。會依照老師的提示詞再運用AI來 解決</p>
+            <p><strong>成果展示：</strong> 內容生動有特色。</p>
+
+            <h4>03｜GROWTH — 學習與成長</h4>
+            <p>學會耐心、靜下心慢慢思考。</p>
+            <p><strong>技能成長：</strong> 學會用具體指令請AI生成我想要的圖片。</p>
+            <p><strong>思考改變：</strong> 要不斷跟它溝通互動，AI才能知道我要的是什麼。</p>
+            <p><strong>自我突破：</strong> 終於克服困難，達成自己的目標理想。</p>
+            <p><strong>未來應用：</strong> 可以應用在工作上及日常生活中。</p>
+
+            <h4>04｜STORY — 分享與感動</h4>
+            <p>可以與周遭朋友分享學習的成果與喜悅，朋友也會給予鼓勵與讚嘆。</p>
+            <p><strong>作品分享：</strong> 他們覺得很驚訝，很歡喜！</p>
+            <p><strong>溫馨互動：</strong> 朋友會說這個貼圖很像您本人耶。</p>
+            <p><strong>情感連結：</strong> 自己製作的貼圖讓我和家人互動更有趣、更親近。</p>
+            <p><strong>創作體悟：</strong> 科技豐富人的生活，讓我們的人生更精彩。</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 章節六：全部貼圖作品展覽館 -->
+    <section id="gallery" class="section-block" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">完整典藏</span>
+          <h2 id="gallery-heading" class="section-title">全部貼圖作品展覽館</h2>
+          <p class="section-desc">完整收錄 43 件創作素材，可依分類篩選，點擊圖片可放大細看並直接到聊天室試傳。</p>
+        </div>
+
+        <div id="filter-bar" class="filter-bar" role="group" aria-label="作品分類篩選">
+          <button type="button" class="btn btn-primary filter-btn" data-filter="all" aria-pressed="true">全部作品 (43)</button>
+          <button type="button" class="btn btn-secondary filter-btn" data-filter="oldman" aria-pressed="false">可愛老爹全圖形貼圖 (4)</button>
+          <button type="button" class="btn btn-secondary filter-btn" data-filter="blessing" aria-pressed="false">小沙彌日常祝福 (19)</button>
+          <button type="button" class="btn btn-secondary filter-btn" data-filter="raw_sheet" aria-pressed="false">無字原畫與總覽 (11)</button>
+          <button type="button" class="btn btn-secondary filter-btn" data-filter="cute_monk" aria-pressed="false">萌趣與彩繪小沙彌 (9)</button>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-quote">思修心靈小站 ——「能夠製作自已專屬的貼圖」</p>
+      <p class="footer-note">可愛老爹與小沙彌的溫暖祝福：願小小的善念，化成一股助人的力量。</p>
+    </div>
+  </footer>
+
+  <!-- 全站固定可見底部大型膠囊導覽列 -->
+  <nav class="bottom-dock" aria-label="全站主選單">
+    <div class="bottom-dock-inner">
+      <a href="#hero" class="dock-link" data-nav="hero" aria-current="page">
+        <span class="dock-icon" aria-hidden="true">🏠</span>
+        <span>迎賓首頁</span>
+      </a>
+      <a href="#chatroom" class="dock-link" data-nav="chatroom">
+        <span class="dock-icon" aria-hidden="true">💬</span>
+        <span>祝福聊天室</span>
+      </a>
+      <a href="#reflection" class="dock-link" data-nav="reflection">
+        <span class="dock-icon" aria-hidden="true">📖</span>
+        <span>創作心得</span>
+      </a>
+      <a href="#gallery" class="dock-link" data-nav="gallery">
+        <span class="dock-icon" aria-hidden="true">🖼️</span>
+        <span>全部作品</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- 作品放大燈箱彈窗 -->
+  <div id="lightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-dialog">
+      <div id="lightbox-img-box" class="lightbox-img-box">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <span id="lightbox-cat" class="art-cat-pill" style="margin-bottom:8px; display:inline-block;"></span>
+      <h3 id="lightbox-title" class="lightbox-title"></h3>
+      <p id="lightbox-blessing" class="lightbox-blessing"></p>
+      <p id="lightbox-file" class="art-file-tag"></p>
+
+      <div class="lightbox-actions">
+        <button type="button" id="btn-lb-prev" class="btn btn-secondary">⬅ 上一張</button>
+        <button type="button" id="btn-lb-send" class="btn btn-primary">在聊天室試傳</button>
+        <button type="button" id="btn-lb-next" class="btn btn-secondary">下一張 ➡</button>
+        <button type="button" id="btn-lb-close" class="btn btn-warm">關閉視窗</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STICKERS_DATA = [
+  {
+    "id": 1,
+    "file": "01.png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌拉響砲歡笑貼圖「恭喜」",
+    "blessing": "恭喜！祝您喜事連連、法喜充滿！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "file": "02.png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌雙手捧草莓蛋糕貼圖「生日快樂」",
+    "blessing": "生日快樂！願您天天開心、福慧增長！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "file": "03.png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌閉眼合十感恩貼圖「謝謝」",
+    "blessing": "謝謝您的溫暖與陪伴，感恩在心！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "file": "04.png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌雙手握拳打氣貼圖「加油」",
+    "blessing": "加油！慢慢來、靜下心，一定做得到！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 5,
+    "file": "05.png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌誇張落淚貼圖「嗚嗚」",
+    "blessing": "嗚嗚～太感動了，謝謝大家的鼓勵！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 6,
+    "file": "06.png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌抱著微笑月亮貼圖「晚安」",
+    "blessing": "晚安！願您一夜好眠、身心安住！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 7,
+    "file": "07.png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌鼓腮跺腳貼圖「氣死我」",
+    "blessing": "深呼吸、放輕鬆，轉個念頭海闊天空！",
+    "bgType": "transparent",
+    "featured": false
+  },
+  {
+    "id": 8,
+    "file": "08.png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌雙手比愛心貼圖「愛你」",
+    "blessing": "愛你喔！把滿滿的善念與愛心送給您！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 9,
+    "file": "可愛佛門小沙彌貼圖集.png",
+    "category": "raw_sheet",
+    "categoryLabel": "無字原畫與總覽",
+    "caption": "可愛佛門小沙彌 24 款日常問候與法喜祝福總覽圖",
+    "blessing": "神隊友、法喜充滿、功德無量，24 款日常問候一次收藏！",
+    "bgType": "green",
+    "featured": false
+  },
+  {
+    "id": 10,
+    "file": "5-4 (5).png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌盤坐蓮花座合十貼圖「阿彌陀佛」",
+    "blessing": "阿彌陀佛！願小小的善念化成助人的力量，平安吉祥！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 11,
+    "file": "5-4 (4).png",
+    "category": "raw_sheet",
+    "categoryLabel": "無字原畫與總覽",
+    "caption": "小沙彌托腮看沙漏與落葉微笑（無字原畫）",
+    "blessing": "靜下心來慢慢思考，珍惜每一個當下。",
+    "bgType": "transparent",
+    "featured": false
+  },
+  {
+    "id": 12,
+    "file": "5-3 (4).png",
+    "category": "raw_sheet",
+    "categoryLabel": "無字原畫與總覽",
+    "caption": "小沙彌雙手懷抱粉紅大愛心（無字原畫）",
+    "blessing": "懷抱一顆溫暖的心，把喜悅分享給身邊的人。",
+    "bgType": "transparent",
+    "featured": false
+  },
+  {
+    "id": 13,
+    "file": "5-2 (4).png",
+    "category": "raw_sheet",
+    "categoryLabel": "無字原畫與總覽",
+    "caption": "小沙彌眨眼比讚散發光芒（無字原畫）",
+    "blessing": "多練習幾次就熟能生巧，給自己一個大大的讚！",
+    "bgType": "transparent",
+    "featured": false
+  },
+  {
+    "id": 14,
+    "file": "5-1 (4).png",
+    "category": "raw_sheet",
+    "categoryLabel": "無字原畫與總覽",
+    "caption": "小沙彌捧著葉片茶杯沐浴陽光（無字原畫）",
+    "blessing": "泡一杯好茶，迎接充滿朝氣的每一天。",
+    "bgType": "transparent",
+    "featured": false
+  },
+  {
+    "id": 15,
+    "file": "4-4 (12).png",
+    "category": "raw_sheet",
+    "categoryLabel": "無字原畫與總覽",
+    "caption": "小沙彌手持念珠感動拭淚（無字原畫）",
+    "blessing": "收到親友的讚嘆與鼓勵，心裡滿滿感動。",
+    "bgType": "transparent",
+    "featured": false
+  },
+  {
+    "id": 16,
+    "file": "4-3 (12).png",
+    "category": "raw_sheet",
+    "categoryLabel": "無字原畫與總覽",
+    "caption": "小沙彌盤坐蓮花座靜心合十（無字原畫）",
+    "blessing": "雙手合十，獻上最真誠的祝福。",
+    "bgType": "transparent",
+    "featured": false
+  },
+  {
+    "id": 17,
+    "file": "4-2 (12).png",
+    "category": "raw_sheet",
+    "categoryLabel": "無字原畫與總覽",
+    "caption": "小沙彌捧著大元寶開心大笑（無字原畫）",
+    "blessing": "笑口常開，福氣自然跟著來！",
+    "bgType": "transparent",
+    "featured": false
+  },
+  {
+    "id": 18,
+    "file": "4-1 (12).png",
+    "category": "raw_sheet",
+    "categoryLabel": "無字原畫與總覽",
+    "caption": "小沙彌高舉右拳歡呼加油（無字原畫）",
+    "blessing": "克服困難達成目標，心中充滿成就感！",
+    "bgType": "transparent",
+    "featured": false
+  },
+  {
+    "id": 19,
+    "file": "3-4 (9).png",
+    "category": "raw_sheet",
+    "categoryLabel": "無字原畫與總覽",
+    "caption": "小沙彌雙手掩嘴害羞甜笑（無字原畫）",
+    "blessing": "聽到朋友說「這個貼圖很像您本人耶」，忍不住開心笑了！",
+    "bgType": "transparent",
+    "featured": false
+  },
+  {
+    "id": 20,
+    "file": "3-3 (9).png",
+    "category": "raw_sheet",
+    "categoryLabel": "無字原畫與總覽",
+    "caption": "小沙彌手持木杖登上山峰微笑（無字原畫）",
+    "blessing": "一步一腳印往上走，總能看見美麗風景。",
+    "bgType": "transparent",
+    "featured": false
+  },
+  {
+    "id": 21,
+    "file": "5-2 (3).png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌眨眼比讚貼圖「好人有好報」",
+    "blessing": "好人有好報！願您的善念帶來滿滿福氣！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 22,
+    "file": "5-1 (3).png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌捧熱茶配暖陽貼圖「早安，您好！」",
+    "blessing": "早安，您好！祝您今天法喜充滿、順心如意！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 23,
+    "file": "4-4 (11).png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌手持念珠感動拭淚貼圖「揪甘心」",
+    "blessing": "揪甘心！感謝家人與法親一路的支持與鼓勵！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 24,
+    "file": "4-3 (11).png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌盤坐蓮花座合十貼圖「日安」",
+    "blessing": "日安！願您今日平安歡喜、諸事圓滿！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 25,
+    "file": "4-2 (11).png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌捧大元寶歡笑貼圖「福氣多一點」",
+    "blessing": "福氣多一點！把好運與歡喜分享給您！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 26,
+    "file": "4-1 (11).png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌高舉右拳歡呼貼圖「Fighting」",
+    "blessing": "Fighting！面對新事物勇敢學習、一起加油！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 27,
+    "file": "3-4 (8).png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌雙手掩嘴甜笑貼圖「不說感恩也難」",
+    "blessing": "不說感恩也難！謝謝您讓互動變得這麼溫暖！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 28,
+    "file": "3-3 (8).png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌手持木杖登頂微笑貼圖「關關難過關關過」",
+    "blessing": "關關難過關關過！多練習幾次就駕輕就熟了！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 29,
+    "file": "3-2 (8).png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌張開雙臂擁抱花朵貼圖「天天開心」",
+    "blessing": "天天開心！讓科技豐富生活，讓人生更精彩！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 30,
+    "file": "3-1 (8).png",
+    "category": "blessing",
+    "categoryLabel": "小沙彌日常祝福",
+    "caption": "小沙彌托腮思考問號貼圖「不知道」",
+    "blessing": "遇到不懂的地方沒關係，靜下心慢慢問、慢慢學！",
+    "bgType": "transparent",
+    "featured": false
+  },
+  {
+    "id": 31,
+    "file": "02好的.jfif",
+    "category": "oldman",
+    "categoryLabel": "可愛老爹全圖形貼圖",
+    "caption": "可愛老爹微笑比讚全圖形動態分鏡（12 格連拍）",
+    "blessing": "好的沒問題！可愛老爹為您比個大讚！",
+    "bgType": "green",
+    "featured": false
+  },
+  {
+    "id": 32,
+    "file": "01恭喜.jfif",
+    "category": "oldman",
+    "categoryLabel": "可愛老爹全圖形貼圖",
+    "caption": "可愛老爹拉響砲慶祝全圖形動態分鏡（12 格連拍）",
+    "blessing": "恭喜恭喜！可愛老爹拉響彩砲為您喝采！",
+    "bgType": "green",
+    "featured": false
+  },
+  {
+    "id": 33,
+    "file": "01恭喜 .png",
+    "category": "oldman",
+    "categoryLabel": "可愛老爹全圖形貼圖",
+    "caption": "可愛老爹繽紛彩帶拉砲慶祝全圖形貼圖（寬幅 12 格連拍）",
+    "blessing": "恭喜發財、萬事如意！繽紛彩帶全圖形祝福送給您！",
+    "bgType": "green",
+    "featured": true
+  },
+  {
+    "id": 34,
+    "file": "繽紛祝福男性表情貼圖集.png",
+    "category": "oldman",
+    "categoryLabel": "可愛老爹全圖形貼圖",
+    "caption": "可愛老爹日常祝福全圖形貼圖集（恭喜、好的、了解、推爆、早日康復、保重、開心、福氣滿滿）",
+    "blessing": "可愛老爹親自上陣！恭喜、好的、保重、福氣滿滿一次送上！",
+    "bgType": "green",
+    "featured": true
+  },
+  {
+    "id": 35,
+    "file": "01.jpg",
+    "category": "cute_monk",
+    "categoryLabel": "萌趣與彩繪小沙彌",
+    "caption": "戴著藍色睡帽準備入睡的萌趣小沙彌",
+    "blessing": "夜深了，戴上睡帽好好休息，養足精神再出發！",
+    "bgType": "dark",
+    "featured": false
+  },
+  {
+    "id": 36,
+    "file": "02.jpg",
+    "category": "cute_monk",
+    "categoryLabel": "萌趣與彩繪小沙彌",
+    "caption": "小花環繞、開心揮手打招呼的萌趣小沙彌",
+    "blessing": "嗨！揮揮手向好朋友與法親家人問聲好！",
+    "bgType": "dark",
+    "featured": true
+  },
+  {
+    "id": 37,
+    "file": "03.jpg",
+    "category": "cute_monk",
+    "categoryLabel": "萌趣與彩繪小沙彌",
+    "caption": "身穿灰袍背心、微笑揮手的萌趣小沙彌",
+    "blessing": "微笑揮手，把內心的喜悅傳遞給您！",
+    "bgType": "dark",
+    "featured": false
+  },
+  {
+    "id": 38,
+    "file": "07.jpg",
+    "category": "cute_monk",
+    "categoryLabel": "萌趣與彩繪小沙彌",
+    "caption": "親切舉手致意的萌趣小沙彌",
+    "blessing": "舉手致意，很高興在思修心靈小站與您相見！",
+    "bgType": "dark",
+    "featured": false
+  },
+  {
+    "id": 39,
+    "file": "00_封面.png",
+    "category": "cute_monk",
+    "categoryLabel": "萌趣與彩繪小沙彌",
+    "caption": "戴著藍色睡帽、蓋棉被微笑的萌趣小沙彌（迎賓主視覺）",
+    "blessing": "歡迎來到思修心靈小站！我是可愛老爹的小幫手！",
+    "bgType": "transparent",
+    "featured": true
+  },
+  {
+    "id": 40,
+    "file": "04.jpg",
+    "category": "cute_monk",
+    "categoryLabel": "萌趣與彩繪小沙彌",
+    "caption": "端正站立、露出親切微笑的萌趣小沙彌",
+    "blessing": "保持微笑、心存善念，每一天都是好日子！",
+    "bgType": "dark",
+    "featured": false
+  },
+  {
+    "id": 41,
+    "file": "05.jpg",
+    "category": "cute_monk",
+    "categoryLabel": "萌趣與彩繪小沙彌",
+    "caption": "雙手合十、眼神清澈微笑的萌趣小沙彌",
+    "blessing": "雙手合十，虔誠獻上最溫暖的祝福！",
+    "bgType": "dark",
+    "featured": true
+  },
+  {
+    "id": 42,
+    "file": "06.jpg",
+    "category": "cute_monk",
+    "categoryLabel": "萌趣與彩繪小沙彌",
+    "caption": "伸手做出「請進、歡迎」手勢的萌趣小沙彌",
+    "blessing": "歡迎光臨！請進來坐坐，一起欣賞貼圖作品！",
+    "bgType": "dark",
+    "featured": true
+  },
+  {
+    "id": 43,
+    "file": "08.jpg",
+    "category": "cute_monk",
+    "categoryLabel": "萌趣與彩繪小沙彌",
+    "caption": "身著橘紅袈裟、手持念珠微笑致意的彩繪風小沙彌",
+    "blessing": "手持念珠、心懷慈悲，願小小善念化成助人的力量。",
+    "bgType": "dark",
+    "featured": true
+  }
+];
+
+    /* 可愛老爹全圖形貼圖單格資料庫（使用 CSS 裁切顯示原圖 assets/繽紛祝福男性表情貼圖集.png，不修改原圖） */
+    const DADDY_FULL_GRAPHIC_CARDS = [
+      {
+        id: "daddy-1",
+        file: "繽紛祝福男性表情貼圖集.png",
+        posX: "0%",
+        posY: "0%",
+        shortLabel: "恭喜（全圖形）",
+        caption: "可愛老爹全圖形貼圖「恭喜」",
+        blessing: "恭喜恭喜！可愛老爹拉響彩砲為您喝采，喜事連連！"
+      },
+      {
+        id: "daddy-2",
+        file: "繽紛祝福男性表情貼圖集.png",
+        posX: "33.3333%",
+        posY: "0%",
+        shortLabel: "好的（全圖形）",
+        caption: "可愛老爹全圖形貼圖「好的」",
+        blessing: "好的沒問題！可愛老爹微笑比讚，全力支持您！"
+      },
+      {
+        id: "daddy-3",
+        file: "繽紛祝福男性表情貼圖集.png",
+        posX: "66.6667%",
+        posY: "0%",
+        shortLabel: "了解（全圖形）",
+        caption: "可愛老爹全圖形貼圖「了解」",
+        blessing: "了解！靜下心慢慢思考、細心溝通，一切都清楚明白！"
+      },
+      {
+        id: "daddy-4",
+        file: "繽紛祝福男性表情貼圖集.png",
+        posX: "100%",
+        posY: "0%",
+        shortLabel: "推爆（全圖形）",
+        caption: "可愛老爹全圖形貼圖「推爆」",
+        blessing: "太讚了、推爆！給您滿滿的鼓勵與讚嘆！"
+      },
+      {
+        id: "daddy-5",
+        file: "繽紛祝福男性表情貼圖集.png",
+        posX: "0%",
+        posY: "100%",
+        shortLabel: "早日康復（全圖形）",
+        caption: "可愛老爹全圖形貼圖「早日康復」",
+        blessing: "捧上繽紛花束祝福您早日康復、身心安康！"
+      },
+      {
+        id: "daddy-6",
+        file: "繽紛祝福男性表情貼圖集.png",
+        posX: "33.3333%",
+        posY: "100%",
+        shortLabel: "保重（全圖形）",
+        caption: "可愛老爹全圖形貼圖「保重」",
+        blessing: "雙手合十祝您保重身體、平安吉祥！"
+      },
+      {
+        id: "daddy-7",
+        file: "繽紛祝福男性表情貼圖集.png",
+        posX: "66.6667%",
+        posY: "100%",
+        shortLabel: "開心（全圖形）",
+        caption: "可愛老爹全圖形貼圖「開心」",
+        blessing: "天天開心！讓科技豐富生活，讓人生更精彩！"
+      },
+      {
+        id: "daddy-8",
+        file: "繽紛祝福男性表情貼圖集.png",
+        posX: "100%",
+        posY: "100%",
+        shortLabel: "福氣滿滿（全圖形）",
+        caption: "可愛老爹全圖形貼圖「福氣滿滿」",
+        blessing: "福氣滿滿！願小小的善念化成一股助人的力量，把福氣送給您！"
+      }
+    ];
+
+    const AUTO_REPLIES = [
+      {
+        cropCard: DADDY_FULL_GRAPHIC_CARDS[5],
+        text: "收到您的祝福了！可愛老爹雙手合十謝謝您，願小小的善念化成一股助人的力量！"
+      },
+      {
+        cropCard: DADDY_FULL_GRAPHIC_CARDS[7],
+        text: "福氣滿滿！能用自己製作的全圖形貼圖問候大家，心裡真是歡喜！"
+      },
+      {
+        cropCard: DADDY_FULL_GRAPHIC_CARDS[3],
+        text: "太讚了！科技豐富人的生活，讓我們的人生更精彩！"
+      },
+      {
+        stickerFile: "5-4 (5).png",
+        stickerAlt: "小沙彌盤坐蓮花座合十貼圖「阿彌陀佛」",
+        bgType: "transparent",
+        text: "阿彌陀佛！多練習幾次就熟能生巧自然而然就駕輕就熟了，把這份喜悅分享給您！"
+      }
+    ];
+
+    const SPRITE_WORKS = [
+      { file: "01恭喜 .png", caption: "可愛老爹繽紛彩帶拉砲慶祝全圖形貼圖（寬幅 12 格連拍）", wide: true },
+      { file: "01恭喜.jfif", caption: "可愛老爹拉響砲慶祝全圖形動態分鏡（12 格連拍）", wide: false },
+      { file: "02好的.jfif", caption: "可愛老爹微笑比讚全圖形動態分鏡（12 格連拍）", wide: false }
+    ];
+
+    const COMPARE_PAIRS = [
+      { label: "早安，您好！", rawFile: "5-1 (4).png", rawCaption: "小沙彌捧著葉片茶杯沐浴陽光（無字原畫）", doneFile: "5-1 (3).png", doneCaption: "小沙彌捧熱茶配暖陽貼圖「早安，您好！」" },
+      { label: "好人有好報", rawFile: "5-2 (4).png", rawCaption: "小沙彌眨眼比讚散發光芒（無字原畫）", doneFile: "5-2 (3).png", doneCaption: "小沙彌眨眼比讚貼圖「好人有好報」" },
+      { label: "Fighting", rawFile: "4-1 (12).png", rawCaption: "小沙彌高舉右拳歡呼加油（無字原畫）", doneFile: "4-1 (11).png", doneCaption: "小沙彌高舉右拳歡呼貼圖「Fighting」" },
+      { label: "福氣多一點", rawFile: "4-2 (12).png", rawCaption: "小沙彌捧著大元寶開心大笑（無字原畫）", doneFile: "4-2 (11).png", doneCaption: "小沙彌捧大元寶歡笑貼圖「福氣多一點」" },
+      { label: "日安", rawFile: "4-3 (12).png", rawCaption: "小沙彌盤坐蓮花座靜心合十（無字原畫）", doneFile: "4-3 (11).png", doneCaption: "小沙彌盤坐蓮花座合十貼圖「日安」" },
+      { label: "揪甘心", rawFile: "4-4 (12).png", rawCaption: "小沙彌手持念珠感動拭淚（無字原畫）", doneFile: "4-4 (11).png", doneCaption: "小沙彌手持念珠感動拭淚貼圖「揪甘心」" },
+      { label: "關關難過關關過", rawFile: "3-3 (9).png", rawCaption: "小沙彌手持木杖登上山峰微笑（無字原畫）", doneFile: "3-3 (8).png", doneCaption: "小沙彌手持木杖登頂微笑貼圖「關關難過關關過」" },
+      { label: "不說感恩也難", rawFile: "3-4 (9).png", rawCaption: "小沙彌雙手掩嘴害羞甜笑（無字原畫）", doneFile: "3-4 (8).png", doneCaption: "小沙彌雙手掩嘴甜笑貼圖「不說感恩也難」" }
+    ];
+
+    /* 支援相對路徑 assets/，並可透過手動資料夾選取器即時對應 Blob URL */
+    const BLOB_ASSET_MAP = new Map();
+
+    function assetUrl(filename) {
+      if (BLOB_ASSET_MAP.has(filename)) {
+        return BLOB_ASSET_MAP.get(filename);
+      }
+      return "assets/" + filename.replace(/ /g, "%20");
+    }
+
+    function refreshCssDaddyBackgrounds() {
+      const daddyUrl = `url('${assetUrl("繽紛祝福男性表情貼圖集.png")}')`;
+      document.querySelectorAll(".js-daddy-bg").forEach(el => {
+        el.style.backgroundImage = daddyUrl;
+      });
+      const heroStage = document.getElementById("hero-full-graphic-stage");
+      if (heroStage) {
+        heroStage.style.backgroundImage = `url('${assetUrl("01恭喜 .png")}')`;
+      }
+    }
+
+    const manualPicker = document.getElementById("manual-assets-picker");
+    if (manualPicker) {
+      manualPicker.addEventListener("change", (e) => {
+        const files = Array.from(e.target.files || []);
+        files.forEach(f => {
+          BLOB_ASSET_MAP.set(f.name, URL.createObjectURL(f));
+        });
+        if (BLOB_ASSET_MAP.size > 0) {
+          document.getElementById("assets-alert").classList.remove("visible");
+          document.querySelectorAll("img[data-asset]").forEach(img => {
+            img.src = assetUrl(img.dataset.asset);
+          });
+          refreshCssDaddyBackgrounds();
+          initChatMessages();
+          renderTrayStickers("daddy_single");
+          selectSpriteWork(currentSpriteIdx);
+          selectComparePair(currentPairIdx);
+          renderGallery("all");
+        }
+      });
+    }
+
+    refreshCssDaddyBackgrounds();
+
+    /* 首頁全圖形貼圖微動畫（尊重減少動態效果設定） */
+    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const heroStageEl = document.getElementById("hero-full-graphic-stage");
+    let heroFrame = 6; // 預設停在彩帶最繽紛的第 7 格
+    if (heroStageEl && !prefersReduced) {
+      setInterval(() => {
+        heroFrame = (heroFrame + 1) % 12;
+        const col = heroFrame % 4;
+        const row = Math.floor(heroFrame / 4);
+        heroStageEl.style.backgroundPosition = `${(col * 100) / 3}% ${(row * 100) / 2}%`;
+      }, 300);
+    }
+
+    /* 深色模式與放大字體 */
+    const htmlEl = document.documentElement;
+    const btnTheme = document.getElementById("btn-theme-toggle");
+    const themeIcon = document.getElementById("theme-toggle-icon");
+    const themeLabel = document.getElementById("theme-toggle-label");
+    const btnFont = document.getElementById("btn-font-toggle");
+    const fontLabel = document.getElementById("font-toggle-label");
+
+    function applyTheme(theme) {
+      const isDark = theme === "dark";
+      htmlEl.setAttribute("data-theme", isDark ? "dark" : "light");
+      btnTheme.setAttribute("aria-pressed", String(isDark));
+      themeIcon.textContent = isDark ? "☀️" : "🌙";
+      themeLabel.textContent = isDark ? "淺色模式" : "深色模式";
+      try { localStorage.setItem("sixiu_theme", theme); } catch (e) {}
+    }
+
+    function applyFontSize(isLarge) {
+      htmlEl.classList.toggle("font-large", isLarge);
+      btnFont.setAttribute("aria-pressed", String(isLarge));
+      fontLabel.textContent = isLarge ? "標準字體" : "放大字體";
+      try { localStorage.setItem("sixiu_font_large", isLarge ? "1" : "0"); } catch (e) {}
+    }
+
+    btnTheme.addEventListener("click", () => {
+      applyTheme(htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark");
+    });
+
+    btnFont.addEventListener("click", () => {
+      applyFontSize(!htmlEl.classList.contains("font-large"));
+    });
+
+    try {
+      if (localStorage.getItem("sixiu_theme") === "dark") applyTheme("dark");
+      if (localStorage.getItem("sixiu_font_large") === "1") applyFontSize(true);
+    } catch (e) {}
+
+    /* LINE 祝福聊天室 */
+    const chatLog = document.getElementById("chat-log");
+    const pickerGrid = document.getElementById("sticker-picker-grid");
+    let replyIndex = 0;
+
+    function createMsgBubble({ type, sender, text, stickerFile, stickerAlt, bgType, cropCard }) {
+      const row = document.createElement("div");
+      row.className = "msg-row " + type;
+
+      const avatar = document.createElement("div");
+      if (type === "incoming") {
+        avatar.className = "msg-avatar daddy-face js-daddy-bg";
+        avatar.style.backgroundImage = `url('${assetUrl("繽紛祝福男性表情貼圖集.png")}')`;
+        avatar.setAttribute("role", "img");
+        avatar.setAttribute("aria-label", "可愛老爹頭像");
+      } else {
+        avatar.className = "msg-avatar";
+        const avatarImg = document.createElement("img");
+        avatarImg.src = assetUrl("05.jpg");
+        avatarImg.alt = "訪客親友頭像";
+        avatar.appendChild(avatarImg);
+      }
+
+      const contentWrap = document.createElement("div");
+      contentWrap.className = "msg-content-wrap";
+
+      const senderEl = document.createElement("span");
+      senderEl.className = "msg-sender";
+      senderEl.textContent = sender;
+      contentWrap.appendChild(senderEl);
+
+      const bubble = document.createElement("div");
+      bubble.className = "msg-bubble";
+
+      if (cropCard) {
+        const stBox = document.createElement("div");
+        stBox.className = "msg-sticker-box full-graphic-msg";
+        const cropEl = document.createElement("div");
+        cropEl.className = "daddy-crop-card";
+        cropEl.style.width = "100%";
+        cropEl.style.height = "100%";
+        cropEl.style.backgroundImage = `url('${assetUrl(cropCard.file)}')`;
+        cropEl.style.backgroundPosition = `${cropCard.posX} ${cropCard.posY}`;
+        cropEl.setAttribute("role", "img");
+        cropEl.setAttribute("aria-label", cropCard.caption);
+        stBox.appendChild(cropEl);
+        bubble.appendChild(stBox);
+      } else if (stickerFile) {
+        const stBox = document.createElement("div");
+        stBox.className = "msg-sticker-box" + (bgType === "dark" ? " bg-dark" : bgType === "green" ? " bg-green" : "");
+        const stImg = document.createElement("img");
+        stImg.src = assetUrl(stickerFile);
+        stImg.alt = stickerAlt || "祝福貼圖";
+        stBox.appendChild(stImg);
+        bubble.appendChild(stBox);
+      }
+
+      if (text) {
+        const p = document.createElement("p");
+        p.style.margin = "0";
+        p.textContent = text;
+        bubble.appendChild(p);
+      }
+
+      contentWrap.appendChild(bubble);
+      row.appendChild(avatar);
+      row.appendChild(contentWrap);
+      chatLog.appendChild(row);
+      chatLog.scrollTop = chatLog.scrollHeight;
+    }
+
+    function initChatMessages() {
+      chatLog.innerHTML = "";
+      createMsgBubble({
+        type: "incoming",
+        sender: "可愛老爹",
+        text: "大家好，我是可愛老爹！歡迎來到思修心靈小站，點選一張全圖形貼圖或小沙彌貼圖，一起把善念與祝福傳出去吧！"
+      });
+      createMsgBubble({
+        type: "incoming",
+        sender: "可愛老爹",
+        cropCard: DADDY_FULL_GRAPHIC_CARDS[0],
+        text: "恭喜恭喜！可愛老爹送上活潑生動的全圖形貼圖，祝您天天法喜充滿！"
+      });
+      createMsgBubble({
+        type: "incoming",
+        sender: "可愛老爹",
+        text: "「…朋友會說這個貼圖很像您本人耶。」"
+      });
+    }
+
+    function sendStickerToChat(item) {
+      if (item.posX !== undefined) {
+        createMsgBubble({
+          type: "outgoing",
+          sender: "來訪親友（您）",
+          cropCard: item,
+          text: item.blessing
+        });
+      } else {
+        createMsgBubble({
+          type: "outgoing",
+          sender: "來訪親友（您）",
+          stickerFile: item.file,
+          stickerAlt: item.caption,
+          bgType: item.bgType,
+          text: item.blessing
+        });
+      }
+
+      const reply = AUTO_REPLIES[replyIndex % AUTO_REPLIES.length];
+      replyIndex++;
+
+      setTimeout(() => {
+        createMsgBubble({
+          type: "incoming",
+          sender: "可愛老爹",
+          cropCard: reply.cropCard,
+          stickerFile: reply.stickerFile,
+          stickerAlt: reply.stickerAlt,
+          bgType: reply.bgType,
+          text: reply.text
+        });
+      }, prefersReduced ? 50 : 450);
+    }
+
+    function renderTrayStickers(filterKey) {
+      pickerGrid.innerHTML = "";
+
+      if (filterKey === "daddy_single") {
+        DADDY_FULL_GRAPHIC_CARDS.forEach(card => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "sticker-pick-btn";
+          btn.setAttribute("aria-label", "傳送貼圖：" + card.caption);
+
+          const thumb = document.createElement("div");
+          thumb.className = "sticker-pick-thumb crop-thumb";
+          const cropDiv = document.createElement("div");
+          cropDiv.className = "daddy-crop-card";
+          cropDiv.style.width = "100%";
+          cropDiv.style.height = "100%";
+          cropDiv.style.backgroundImage = `url('${assetUrl(card.file)}')`;
+          cropDiv.style.backgroundPosition = `${card.posX} ${card.posY}`;
+          cropDiv.setAttribute("role", "img");
+          cropDiv.setAttribute("aria-label", card.caption);
+          thumb.appendChild(cropDiv);
+
+          const name = document.createElement("span");
+          name.className = "sticker-pick-name";
+          name.textContent = card.shortLabel;
+
+          btn.appendChild(thumb);
+          btn.appendChild(name);
+          btn.addEventListener("click", () => sendStickerToChat(card));
+          pickerGrid.appendChild(btn);
+        });
+        return;
+      }
+
+      const list = STICKERS_DATA.filter(item => filterKey === "featured" ? item.featured : item.category === filterKey);
+
+      list.forEach(item => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "sticker-pick-btn";
+        btn.setAttribute("aria-label", "傳送貼圖：" + item.caption);
+
+        const thumb = document.createElement("div");
+        thumb.className = "sticker-pick-thumb" + (item.bgType === "dark" ? " bg-dark" : item.bgType === "green" ? " bg-green" : "");
+        const img = document.createElement("img");
+        img.src = assetUrl(item.file);
+        img.alt = item.caption;
+        img.loading = "lazy";
+        thumb.appendChild(img);
+
+        const name = document.createElement("span");
+        name.className = "sticker-pick-name";
+        name.textContent = item.caption.replace(/^小沙彌.*?貼圖/, "").replace(/[「」]/g, "") || item.caption;
+
+        btn.appendChild(thumb);
+        btn.appendChild(name);
+        btn.addEventListener("click", () => sendStickerToChat(item));
+        pickerGrid.appendChild(btn);
+      });
+    }
+
+    document.querySelectorAll(".tray-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".tray-tab").forEach(t => t.setAttribute("aria-selected", "false"));
+        tab.setAttribute("aria-selected", "true");
+        renderTrayStickers(tab.dataset.tray);
+      });
+    });
+
+    document.getElementById("btn-random-sticker").addEventListener("click", () => {
+      const pool = [...DADDY_FULL_GRAPHIC_CARDS, ...STICKERS_DATA.filter(s => s.featured)];
+      sendStickerToChat(pool[Math.floor(Math.random() * pool.length)]);
+    });
+
+    document.getElementById("btn-clear-chat").addEventListener("click", initChatMessages);
+
+    initChatMessages();
+    renderTrayStickers("daddy_single");
+
+    /* 會動的貼圖分鏡劇場 */
+    const spriteStage = document.getElementById("sprite-stage");
+    const theaterCaption = document.getElementById("theater-caption");
+    const theaterFrameBadge = document.getElementById("theater-frame-badge");
+    const spriteFullSheet = document.getElementById("sprite-full-sheet");
+    const btnSpriteToggle = document.getElementById("btn-sprite-toggle");
+    const btnSpriteSpeed = document.getElementById("btn-sprite-speed");
+
+    let currentSpriteIdx = 0;
+    let currentFrame = 0;
+    let spriteIntervalMs = 260;
+    let spriteTimer = null;
+    let isSpritePlaying = !prefersReduced;
+
+    function updateSpriteFrame() {
+      const col = currentFrame % 4;
+      const row = Math.floor(currentFrame / 4);
+      spriteStage.style.backgroundPosition = `${(col * 100) / 3}% ${(row * 100) / 2}%`;
+      theaterFrameBadge.textContent = `第 ${currentFrame + 1} / 12 格`;
+    }
+
+    function startSpriteLoop() {
+      if (spriteTimer) clearInterval(spriteTimer);
+      if (!isSpritePlaying) {
+        btnSpriteToggle.textContent = "播放動畫";
+        return;
+      }
+      btnSpriteToggle.textContent = "暫停動畫";
+      spriteTimer = setInterval(() => {
+        currentFrame = (currentFrame + 1) % 12;
+        updateSpriteFrame();
+      }, spriteIntervalMs);
+    }
+
+    function selectSpriteWork(idx) {
+      currentSpriteIdx = idx;
+      currentFrame = 0;
+      const work = SPRITE_WORKS[idx];
+      spriteStage.style.backgroundImage = `url('${assetUrl(work.file)}')`;
+      spriteStage.classList.toggle("wide", work.wide);
+      spriteStage.setAttribute("aria-label", work.caption);
+      theaterCaption.textContent = work.caption;
+      spriteFullSheet.src = assetUrl(work.file);
+      spriteFullSheet.alt = work.caption + "完整分鏡圖";
+      updateSpriteFrame();
+
+      document.querySelectorAll(".sprite-select-btn").forEach((btn, i) => {
+        const active = i === idx;
+        btn.setAttribute("aria-pressed", String(active));
+        btn.classList.toggle("btn-primary", active);
+        btn.classList.toggle("btn-secondary", !active);
+      });
+    }
+
+    document.querySelectorAll(".sprite-select-btn").forEach(btn => {
+      btn.addEventListener("click", () => selectSpriteWork(Number(btn.dataset.sprite)));
+    });
+
+    btnSpriteToggle.addEventListener("click", () => {
+      isSpritePlaying = !isSpritePlaying;
+      startSpriteLoop();
+    });
+
+    btnSpriteSpeed.addEventListener("click", () => {
+      if (spriteIntervalMs === 260) {
+        spriteIntervalMs = 600;
+        btnSpriteSpeed.textContent = "恢復正常速度";
+      } else {
+        spriteIntervalMs = 260;
+        btnSpriteSpeed.textContent = "慢速細看";
+      }
+      if (isSpritePlaying) startSpriteLoop();
+    });
+
+    selectSpriteWork(0);
+    startSpriteLoop();
+
+    /* 無字原圖與祝福完稿對照 */
+    const comparePills = document.getElementById("compare-pills");
+    const compareRawImg = document.getElementById("compare-raw-img");
+    const compareRawCaption = document.getElementById("compare-raw-caption");
+    const compareDoneImg = document.getElementById("compare-done-img");
+    const compareDoneCaption = document.getElementById("compare-done-caption");
+    const btnCompareTry = document.getElementById("btn-compare-try");
+    let currentPairIdx = 0;
+
+    function selectComparePair(idx) {
+      currentPairIdx = idx;
+      const pair = COMPARE_PAIRS[idx];
+      compareRawImg.src = assetUrl(pair.rawFile);
+      compareRawImg.alt = pair.rawCaption;
+      compareRawCaption.textContent = pair.rawCaption;
+
+      compareDoneImg.src = assetUrl(pair.doneFile);
+      compareDoneImg.alt = pair.doneCaption;
+      compareDoneCaption.textContent = pair.doneCaption;
+
+      comparePills.querySelectorAll("button").forEach((b, i) => {
+        const active = i === idx;
+        b.setAttribute("aria-pressed", String(active));
+        b.classList.toggle("btn-primary", active);
+        b.classList.toggle("btn-secondary", !active);
+      });
+    }
+
+    COMPARE_PAIRS.forEach((pair, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = idx === 0 ? "btn btn-primary" : "btn btn-secondary";
+      btn.textContent = pair.label;
+      btn.setAttribute("aria-pressed", String(idx === 0));
+      btn.addEventListener("click", () => selectComparePair(idx));
+      comparePills.appendChild(btn);
+    });
+
+    btnCompareTry.addEventListener("click", () => {
+      const pair = COMPARE_PAIRS[currentPairIdx];
+      const found = STICKERS_DATA.find(s => s.file === pair.doneFile);
+      if (found) {
+        document.getElementById("chatroom").scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth" });
+        sendStickerToChat(found);
+      }
+    });
+
+    /* 全部貼圖作品展覽館與燈箱 */
+    const galleryGrid = document.getElementById("gallery-grid");
+    const lightbox = document.getElementById("lightbox");
+    const lbImgBox = document.getElementById("lightbox-img-box");
+    const lbImg = document.getElementById("lightbox-img");
+    const lbCat = document.getElementById("lightbox-cat");
+    const lbTitle = document.getElementById("lightbox-title");
+    const lbBlessing = document.getElementById("lightbox-blessing");
+    const lbFile = document.getElementById("lightbox-file");
+
+    let currentFilteredList = [...STICKERS_DATA];
+    let currentLightboxIdx = 0;
+    let lastFocusedEl = null;
+
+    function openLightbox(indexInFiltered) {
+      currentLightboxIdx = indexInFiltered;
+      const item = currentFilteredList[currentLightboxIdx];
+      if (!item) return;
+
+      lastFocusedEl = document.activeElement;
+      lbImgBox.className = "lightbox-img-box" + (item.bgType === "dark" ? " bg-dark" : item.bgType === "green" ? " bg-green" : "");
+      lbImg.src = assetUrl(item.file);
+      lbImg.alt = item.caption;
+      lbCat.textContent = item.categoryLabel;
+      lbTitle.textContent = item.caption;
+      lbBlessing.textContent = "祝福語：" + item.blessing;
+      lbFile.textContent = "素材原檔名：assets/" + item.file;
+
+      lightbox.classList.add("open");
+      document.getElementById("btn-lb-close").focus();
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      if (lastFocusedEl) lastFocusedEl.focus();
+    }
+
+    function renderGallery(filterKey) {
+      galleryGrid.innerHTML = "";
+      currentFilteredList = filterKey === "all"
+        ? [...STICKERS_DATA]
+        : STICKERS_DATA.filter(item => item.category === filterKey);
+
+      currentFilteredList.forEach((item, idx) => {
+        const card = document.createElement("article");
+        card.className = "art-card";
+
+        const frame = document.createElement("div");
+        frame.className = "art-frame" + (item.bgType === "dark" ? " bg-dark" : item.bgType === "green" ? " bg-green" : "");
+        frame.tabIndex = 0;
+        frame.setAttribute("role", "button");
+        frame.setAttribute("aria-label", "放大檢視：" + item.caption);
+
+        const img = document.createElement("img");
+        img.src = assetUrl(item.file);
+        img.alt = item.caption;
+        img.loading = "lazy";
+        frame.appendChild(img);
+
+        frame.addEventListener("click", () => openLightbox(idx));
+        frame.addEventListener("keydown", e => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openLightbox(idx);
+          }
+        });
+
+        const meta = document.createElement("div");
+        meta.className = "art-meta";
+
+        const catPill = document.createElement("span");
+        catPill.className = "art-cat-pill";
+        catPill.textContent = item.categoryLabel;
+
+        const cap = document.createElement("h3");
+        cap.className = "art-caption";
+        cap.textContent = item.caption;
+
+        const fileTag = document.createElement("span");
+        fileTag.className = "art-file-tag";
+        fileTag.textContent = item.file;
+
+        meta.appendChild(catPill);
+        meta.appendChild(cap);
+        meta.appendChild(fileTag);
+
+        const actions = document.createElement("div");
+        actions.className = "art-card-actions";
+
+        const viewBtn = document.createElement("button");
+        viewBtn.type = "button";
+        viewBtn.className = "btn btn-secondary";
+        viewBtn.textContent = "放大細看";
+        viewBtn.addEventListener("click", () => openLightbox(idx));
+
+        const sendBtn = document.createElement("button");
+        sendBtn.type = "button";
+        sendBtn.className = "btn btn-primary";
+        sendBtn.textContent = "試傳祝福";
+        sendBtn.addEventListener("click", () => {
+          document.getElementById("chatroom").scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth" });
+          sendStickerToChat(item);
+        });
+
+        actions.appendChild(viewBtn);
+        actions.appendChild(sendBtn);
+
+        card.appendChild(frame);
+        card.appendChild(meta);
+        card.appendChild(actions);
+        galleryGrid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => {
+          b.setAttribute("aria-pressed", "false");
+          b.classList.remove("btn-primary");
+          b.classList.add("btn-secondary");
+        });
+        btn.setAttribute("aria-pressed", "true");
+        btn.classList.remove("btn-secondary");
+        btn.classList.add("btn-primary");
+        renderGallery(btn.dataset.filter);
+      });
+    });
+
+    document.getElementById("btn-lb-prev").addEventListener("click", () => {
+      openLightbox((currentLightboxIdx - 1 + currentFilteredList.length) % currentFilteredList.length);
+    });
+
+    document.getElementById("btn-lb-next").addEventListener("click", () => {
+      openLightbox((currentLightboxIdx + 1) % currentFilteredList.length);
+    });
+
+    document.getElementById("btn-lb-send").addEventListener("click", () => {
+      const item = currentFilteredList[currentLightboxIdx];
+      closeLightbox();
+      if (item) {
+        document.getElementById("chatroom").scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth" });
+        sendStickerToChat(item);
+      }
+    });
+
+    document.getElementById("btn-lb-close").addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", e => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape" && lightbox.classList.contains("open")) closeLightbox();
+    });
+
+    renderGallery("all");
+
+    /* 底部固定導覽列目前章節標示 */
+    const dockLinks = document.querySelectorAll(".dock-link");
+    const observedSections = ["hero", "chatroom", "reflection", "gallery"]
+      .map(id => document.getElementById(id))
+      .filter(Boolean);
+
+    function setActiveDock(navId) {
+      dockLinks.forEach(link => {
+        if (link.dataset.nav === navId) {
+          link.setAttribute("aria-current", "page");
+        } else {
+          link.removeAttribute("aria-current");
+        }
+      });
+    }
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) setActiveDock(entry.target.id);
+        });
+      }, { rootMargin: "-25% 0px -55% 0px" });
+
+      observedSections.forEach(sec => observer.observe(sec));
+    }
+  </script>
+</body>
+</html>
